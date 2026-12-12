@@ -1,6 +1,6 @@
 module github.com/IceCodeNew/mtg
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/OneOfOne/xxhash v1.2.8
@@ -20,9 +20,9 @@ require (
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/stretchr/testify v1.12.1
 	github.com/tylertreat/BoomFilters v0.0.0-20251117164519-53813c36cc1b
-	golang.org/x/crypto v0.59.0
-	golang.org/x/net v0.62.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/crypto v0.60.0
+	golang.org/x/net v0.64.0
+	golang.org/x/sys v0.51.0
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
